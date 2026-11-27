@@ -12,7 +12,12 @@ for (const file of files) {
   fs.mkdirSync(path.dirname(target), { recursive: true });
   fs.copyFileSync(path.join(root, 'mcc-mockup', file), target);
 }
+for (const file of ['index.html','app.html','yellow.css','yellow.js','staff.js']) {
+  const target=path.join(out,'design-yellow',file);
+  fs.mkdirSync(path.dirname(target),{recursive:true});
+  fs.copyFileSync(path.join(root,'design-yellow',file),target);
+}
 fs.copyFileSync(path.join(root, 'brief-extracted.txt'), path.join(out, 'brief-extracted.txt'));
-fs.writeFileSync(path.join(out, 'index.html'), '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=./mcc-mockup/index.html"><title>MCC Church App</title></head><body><a href="./mcc-mockup/index.html">Open the MCC Church App preview</a></body></html>');
+fs.writeFileSync(path.join(out, 'index.html'), '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=./design-yellow/app.html"><title>MCC Church App</title></head><body><a href="./design-yellow/app.html">Open the MCC Church App preview</a></body></html>');
 fs.writeFileSync(path.join(out, '.nojekyll'), '');
 console.log('Review build ready in dist/');

@@ -5,7 +5,7 @@
   "description": "Midlands Christian Centre church app and staff workspace design preview",
   "scripts": {
     "start": "node mcc-mockup/preview.cjs",
-    "test": "node --check mcc-mockup/app.js && node --check mcc-mockup/refinements.js && node mcc-mockup/check-refinements.cjs",
+    "test": "node --check mcc-mockup/app.js && node --check mcc-mockup/refinements.js && node mcc-mockup/check-refinements.cjs && node --check design-yellow/yellow.js && node --check design-yellow/staff.js",
     "build": "node scripts/build.cjs"
   }
 }
