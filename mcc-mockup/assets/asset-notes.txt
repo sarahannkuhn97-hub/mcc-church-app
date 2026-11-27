@@ -1,0 +1,17 @@
+MCC mockup assets
+
+mcc-logo-transparent.png: transparent PNG rendition of the supplied MCC reference, created with the built-in image generation tool. Intended for a dark background; final brand approval is still needed. The original textured JPG is not displayed in the current design.
+Final logo prompt: Create a clean flat professional transparent PNG rendition of the reference: white MCC CHURCH, white dove with olive twig, burnt-red cross, white rule and Estcourt, KZN. Smooth solid shapes, no textured background.
+
+pantry.png: generated sample illustration, not a photo of MCC or its activities.
+Prompt: Photorealistic editorial photo of a cardboard community donation box containing unbranded tins, pasta, rice and vegetables on a wooden table in warm natural light; no people, text or logos.
+
+prayer.png: generated sample illustration, not a photo of MCC or its members.
+Prompt: Photorealistic editorial photo of adult hands clasped in prayer beside a closed Bible on a wooden table in warm window light; no visible face, text overlays or logos.
+
+Prayer form research:
+https://www.stjohnsmiddletown.org/prayer-request
+https://www.victoryharvest.org/churchresources/requestprayer/
+Applied: anonymous submission, optional contact details, explicit follow-up choice. MCC's brief governs private pastoral-team access.
+
+church-welcome.png: generated illustrative image, not MCC members. Built-in image generation prompt: Natural editorial photograph of a small diverse group of adult church friends warmly greeting one another outside a modest brick church entrance after a service; candid smiles, everyday smart casual clothing, morning daylight; wide landscape, no text or logos.

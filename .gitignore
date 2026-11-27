@@ -1,0 +1,12 @@
+# Local-only drafts and build output
+dist/
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+mcc-mockup/concept-one/
+mcc-mockup/redesign.cjs
+mcc-mockup/refinements-base.css
+mcc-mockup/assets/mcc-logo.jpg

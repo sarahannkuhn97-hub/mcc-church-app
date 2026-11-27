@@ -1,0 +1,40 @@
+MCC Church App Development Brief
+Midlands Christian Centre
+We want a simple church app that helps our team stay in touch with the people who attend MCC, see how families are connected and manage home cells. The congregation should be able to see what’s happening, receive announcements, submit prayer requests and give. First-time visitors should be able to connect by scanning a QR code.
+1  People and family records
+Create one record per person, including children. Record first name, surname, cell number where applicable and an optional birthday using day and month only. Allow records to be created when a cell number or birthday is unavailable.
+Search by first name, surname or cell number. On a phone, tap the number to call or open a WhatsApp chat.
+Link existing records for spouses, children, parents and guardians. A relationship should be visible from either person’s profile. Support children with multiple linked parents or guardians and people with different surnames.
+Let authorised staff archive people who have moved away or no longer attend. Keep their contact details and family links, hide them from active lists and birthday views, and allow staff to find and restore them.
+2  Home cells
+Record each home cell’s name, leader, meeting day and time, and members. On a person’s profile, show their home cell and its leader.
+When I tap the home cell leader’s name from someone’s record, I want to see everyone in that home cell straight away. If a leader leads more than one group, open the group shown on that person’s record.
+Let authorised staff add or move people between groups and see who has yet to be assigned a home cell.
+3  Birthdays
+Let staff tap any month to see everyone with a birthday that month, ordered by day. Show upcoming birthdays and let staff open a person’s record from the list to send a message. Keep the birthday view private.
+
+4  I’m New and the visitor QR code
+Provide a reusable QR code we can put on a church slide or print at the welcome desk. Scanning it should open the I’m New form directly in the phone’s browser, without requiring an app download or login.
+Ask for first name, surname and cell number, with an optional message and an option to request contact. Send submissions to a private staff inbox or queue. Let staff mark follow-up as complete and link the submission to an existing record or create a new one after review.
+5  What’s On and the church calendar
+Provide day, week and month views. We should be able to move through the calendar week by week, tap a date to see everything happening that day in time order, and open a month to see all its events. Make it easy to jump to any month in the year to plan ahead.
+Each event should show its title, date, start time, end time where applicable, venue and any relevant details. Support recurring events such as Sunday Celebration. Show times in South African local time.
+Link What’s On to a designated MCC Google Calendar. The proposed setup is for staff to add or update events in Google Calendar and have those changes appear in the app, including changes to recurring events and cancellations. Use a calendar specifically for events that can be shared with the congregation.
+6  Announcements
+Let authorised staff write and preview an announcement, then broadcast it as a push notification to everyone using the app who has enabled notifications. Examples include a bereavement announcement or a special prayer meeting. Tapping the alert should open the announcement in the app.
+Keep a list of recent announcements in the app so people can catch up even if they missed an alert. Let staff publish an announcement in the app without sending a push when appropriate.
+7  Prayer requests and giving
+Add a Prayer Request button that opens a form where people can type their request and optionally provide contact details if they want someone to respond. Deliver requests privately to the designated pastoral team.
+Include a Give button in the first release. The simplest option is to open a hosted giving page approved by MCC. MCC will confirm the giving provider and destination before the app goes live.
+
+8  Access and administration
+Make congregation features easy to find on a phone. Put the people directory, family links, birthday lists and staff inboxes behind individual logins.
+Let MCC decide who can view, edit and export directory records. A proposed starting point is for office staff to manage records and for home cell leaders to see their own groups. Limit access to children’s details, prayer requests and archived records to the people MCC authorises for each purpose.
+Provide a spreadsheet export for authorised staff, routine backups and a tested way to restore the data. If MCC has an existing spreadsheet, agree how to import it and check for duplicates before launch.
+Keep the first release focused on the directory and the features in this brief. Sermons and videos can be considered in a future release.
+9  Decisions to confirm with MCC
+App format. Confirm whether MCC needs an iPhone and Android app or whether an installable web app will do. Demonstrate how people install it, enable notifications and receive an announcement on both types of phone. The visitor QR form should work in a normal browser either way.
+Content and accounts. MCC will supply the logo, welcome wording, Google Calendar account or calendar, and giving link. Agree who owns the app and its service accounts and who can publish announcements or update events.
+Follow-up and privacy. Name the people who receive visitor submissions and prayer requests. Agree what form notices to display, who can see each type of record and how long to keep archived details and submissions.
+10  What we would like to see before launch
+Please show us a working version with sample data. We’d like to scan the visitor QR code, find a person and open their home cell roster, archive and restore a record, browse birthdays by month, see a Google Calendar update in What’s On, receive a test announcement, submit a private prayer request and open the giving page. Please provide a short handover so the team can manage these features themselves.

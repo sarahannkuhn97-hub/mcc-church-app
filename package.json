@@ -1,0 +1,11 @@
+{
+  "name": "mcc-church-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Midlands Christian Centre church app and staff workspace design preview",
+  "scripts": {
+    "start": "node mcc-mockup/preview.cjs",
+    "test": "node --check mcc-mockup/app.js && node --check mcc-mockup/refinements.js && node mcc-mockup/check-refinements.cjs",
+    "build": "node scripts/build.cjs"
+  }
+}
